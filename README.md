@@ -1,8 +1,8 @@
-# 🤖 Blog-to-Tweet Automation Pipeline
+#  Blog-to-Tweet Automation Pipeline
 
 Automated workflow that fetches your latest Dev.to blog post, generates a summary, and posts it to Twitter using **event-driven architecture** with TypeScript.
 
-## 🏗️ Architecture
+##  Architecture
 
 This project uses an event-driven architecture with chained steps:
 
@@ -13,17 +13,17 @@ Step 2: Summarize Content (AI/Simple)
     ↓ emits CONTENT_SUMMARIZED event
 Step 3: Post to Twitter (Twitter API)
     ↓ emits TWEET_POSTED event
-Done! ✅
+Done! 
 ```
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Node.js 18+ and npm
 - Dev.to API key
 - Twitter API credentials (API Key, Secret, Access Token, Access Secret)
 - OpenAI API key (optional, for AI-powered summarization)
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Install Dependencies
 
@@ -74,7 +74,7 @@ OPENAI_API_KEY=your_openai_api_key_here
 2. Generate an API key from your account settings
 3. If not provided, the system will use simple text-based summarization
 
-## 💻 Usage
+##  Usage
 
 ### Build the project:
 
@@ -94,7 +94,7 @@ npm run dev
 npm start
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 blog-to-tweet-automation/
@@ -112,14 +112,14 @@ blog-to-tweet-automation/
 └── README.md
 ```
 
-## 🔄 Event Flow
+##  Event Flow
 
 1. **BLOG_FETCHED**: Triggered when a blog post is fetched from Dev.to
 2. **CONTENT_SUMMARIZED**: Triggered when content is summarized
 3. **TWEET_POSTED**: Triggered when tweet is successfully posted
 4. **ERROR**: Triggered when any step fails
 
-## 🎯 Features
+##  Features
 
 - ✅ Event-driven architecture with typed events
 - ✅ Automatic content summarization (AI or rule-based)
@@ -172,7 +172,7 @@ schtasks /create /tn "BlogToTweet" /tr "node C:\Users\DELL\Documents\blog-to-twe
 0 9 * * * cd /path/to/project && node dist/index.js
 ```
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### "Missing required environment variable"
 - Ensure all required variables are set in your `.env` file
@@ -196,7 +196,7 @@ schtasks /create /tn "BlogToTweet" /tr "node C:\Users\DELL\Documents\blog-to-twe
 ## 📝 Example Output
 
 ```
-🚀 Starting Blog-to-Tweet Automation Pipeline...
+ Starting Blog-to-Tweet Automation Pipeline...
 
 [Step 1] Fetching latest blog post for @yourusername...
 [Step 1] ✓ Fetched: "Your Amazing Blog Post Title"
@@ -208,32 +208,10 @@ schtasks /create /tn "BlogToTweet" /tr "node C:\Users\DELL\Documents\blog-to-twe
 [Step 3] ✓ Tweet posted: https://twitter.com/i/web/status/1234567890
 [Event Emitted] TWEET_POSTED at 2025-10-27T15:30:05.000Z
 
-✅ Pipeline completed successfully!
+ Pipeline completed successfully!
 📝 Tweet: Your Amazing Blog Post Title...
 🔗 URL: https://twitter.com/i/web/status/1234567890
 ```
 
-## 🔐 Security Notes
 
-- Never commit your `.env` file to version control
-- Keep your API keys secure and rotate them regularly
-- Use environment variables for all sensitive data
-- Consider using a secrets manager in production
 
-## 📄 License
-
-MIT
-
-## 🤝 Contributing
-
-Feel free to submit issues and pull requests!
-
-## 🆘 Support
-
-If you encounter any issues, please check:
-1. All environment variables are correctly set
-2. API credentials are valid and have proper permissions
-3. You have an active internet connection
-4. Your Dev.to account has published posts
-
-For more help, create an issue in the repository.
